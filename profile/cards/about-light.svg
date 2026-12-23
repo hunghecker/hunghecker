@@ -1,0 +1,86 @@
+<svg id="still" xmlns="http://www.w3.org/2000/svg" width="1280" height="352" viewBox="0 0 1280 352" role="img">
+<title>About. today: feat: build Haruna Music for web and desktop. this week: learn: explore audio streaming with Rust. last month: docs: refresh my GitHub project showcase. 2024: init: start my full-stack journey</title>
+<style>
+@font-face{font-family:"JetBrains Mono";font-weight:600;src:url(data:font/woff2;base64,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) format("woff2")}
+text{font-family:"JetBrains Mono",monospace;font-weight:600;font-variant-ligatures:none}
+svg{--ink:#E1141A;--glow:#F08A80}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pop,.flip,.drop,.rise,.trace,.spark,.sweep,.fill {
+    transform-box:fill-box;transform-origin:center;
+    animation:pop 12s cubic-bezier(.24,.75,.26,1) var(--d,0ms) infinite both
+  }
+  .flip{animation-name:flip}
+  .drop{animation-name:drop}
+  .rise{animation-name:rise}
+  .trace{animation-name:trace;transform-origin:top}
+  .spark{animation-name:spark}
+  .sweep{animation-name:sweep}
+  .fill{animation-name:fill}
+}
+@media (prefers-reduced-motion: reduce) {
+  *{animation:none!important}
+}
+@keyframes pop {
+  0%,98%,100%{opacity:0;transform:scale(.15)}
+  2%{opacity:1;transform:scale(1.09)}
+  3.3%,94%{opacity:1;transform:scale(1)}
+}
+@keyframes rise {
+  0%,98%,100%{opacity:0;transform:translateY(6px)}
+  3%,94%{opacity:1;transform:translateY(0)}
+}
+@keyframes trace {
+  0%,98%,100%{transform:scaleY(0)}
+  8%,94%{transform:scaleY(1)}
+}
+@keyframes flip {
+  0%,98%,100%{opacity:0;transform:scaleX(.02) skewY(-7deg)}
+  3%,94%{opacity:1;transform:scaleX(1) skewY(0deg)}
+}
+@keyframes drop {
+  0%,98%,100%{opacity:0;transform:translateY(-24px)}
+  3%,94%{opacity:1;transform:translateY(0)}
+}
+@keyframes sweep {
+  0%,98%,100%{opacity:0;transform:scale(.4)}
+  2%,12%,20%,94%{opacity:1;transform:scale(1);fill:var(--ink)}
+  16%{opacity:1;transform:scale(1.06);fill:var(--glow)}
+}
+@keyframes spark {
+  0%,12%,100%{opacity:0;transform:scale(1)}
+  1.4%,7%{opacity:1;transform:scale(1.17)}
+}
+/* Some SVG image decoders omit the motion preference of the embedding page. */
+#still:target * { animation:none!important }
+@keyframes fill {
+  0%,98%,100%{opacity:0;transform:scaleY(.3)}
+  1.6%,94%{opacity:1;transform:scaleY(1)}
+}
+</style>
+<rect x="1" y="1" width="1278" height="350" rx="22" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
+<rect x="38" y="32" width="4.7" height="4.7" rx="0.75" fill="#E1141A" class="pop" style="--d:0ms"/><rect x="43" y="32" width="4.7" height="4.7" rx="0.75" fill="#E1141A" class="pop" style="--d:23ms"/><rect x="38" y="37" width="4.7" height="4.7" rx="0.75" fill="#E1141A" class="pop" style="--d:23ms"/><rect x="43" y="37" width="4.7" height="4.7" rx="0.75" fill="#E1141A" class="pop" style="--d:46ms"/><rect x="63" y="37" width="4.7" height="4.7" rx="0.75" fill="#E1141A" class="pop" style="--d:138ms"/><rect x="68" y="37" width="4.7" height="4.7" rx="0.75" fill="#E1141A" class="pop" style="--d:161ms"/><rect x="43" y="42" width="4.7" height="4.7" rx="0.75" fill="#E1141A" class="pop" style="--d:69ms"/><rect x="63" y="42" width="4.7" height="4.7" rx="0.75" fill="#E1141A" class="pop" style="--d:161ms"/><rect x="68" y="42" width="4.7" height="4.7" rx="0.75" fill="#E1141A" class="pop" style="--d:184ms"/><rect x="43" y="47" width="4.7" height="4.7" rx="0.75" fill="#E1141A" class="pop" style="--d:92ms"/><rect x="63" y="47" width="4.7" height="4.7" rx="0.75" fill="#E1141A" class="pop" style="--d:184ms"/><rect x="43" y="52" width="4.7" height="4.7" rx="0.75" fill="#E1141A" class="pop" style="--d:115ms"/><rect x="48" y="52" width="4.7" height="4.7" rx="0.75" fill="#E1141A" class="pop" style="--d:138ms"/><rect x="53" y="52" width="4.7" height="4.7" rx="0.75" fill="#E1141A" class="pop" style="--d:161ms"/><rect x="58" y="52" width="4.7" height="4.7" rx="0.75" fill="#E1141A" class="pop" style="--d:184ms"/><rect x="38" y="57" width="4.7" height="4.7" rx="0.75" fill="#E1141A" class="pop" style="--d:115ms"/><rect x="43" y="57" width="4.7" height="4.7" rx="0.75" fill="#E1141A" class="pop" style="--d:138ms"/><rect x="38" y="62" width="4.7" height="4.7" rx="0.75" fill="#E1141A" class="pop" style="--d:138ms"/><rect x="43" y="62" width="4.7" height="4.7" rx="0.75" fill="#E1141A" class="pop" style="--d:161ms"/>
+<text x="91" y="61" text-anchor="start" fill="#1E0B0C" font-size="32" letter-spacing="0">git log --graph</text>
+<rect x="39" y="88" width="1202" height="2" rx="0" fill="#EAD3CC"/>
+<rect x="55" y="131" width="4" height="171" rx="1" fill="#F08A80" class="trace" style="--d:0ms"/>
+<rect x="47" y="122" width="20" height="20" rx="3.2" fill="#E1141A" class="pop" style="--d:0ms"/>
+<text x="96" y="140" text-anchor="start" fill="#9A0B10" font-size="24" letter-spacing="0" class="rise" style="--d:0ms">b7cb1de</text>
+<text x="235" y="140" text-anchor="start" fill="#E1141A" font-size="22" letter-spacing="0" class="rise" style="--d:60ms">(HEAD -&gt; main)</text>
+<text x="440" y="140" text-anchor="start" fill="#1E0B0C" font-size="23.75" letter-spacing="0" class="rise" style="--d:90ms">feat: build Haruna Music for web and desktop</text>
+<text x="1234" y="140" text-anchor="end" fill="#7A5E5A" font-size="22" letter-spacing="0" class="rise" style="--d:130ms">today</text>
+<rect x="47" y="179" width="20" height="20" rx="3.2" fill="#E1141A" class="pop" style="--d:240ms"/>
+<rect x="52" y="184" width="10" height="10" rx="1.6" fill="#FBF3EC" class="pop" style="--d:240ms"/>
+<text x="96" y="197" text-anchor="start" fill="#9A0B10" font-size="24" letter-spacing="0" class="rise" style="--d:240ms">9b5971a</text>
+<text x="235" y="197" text-anchor="start" fill="#1E0B0C" font-size="24" letter-spacing="0" class="rise" style="--d:330ms">learn: explore audio streaming with Rust</text>
+<text x="1234" y="197" text-anchor="end" fill="#7A5E5A" font-size="22" letter-spacing="0" class="rise" style="--d:370ms">this week</text>
+<rect x="47" y="236" width="20" height="20" rx="3.2" fill="#E1141A" class="pop" style="--d:480ms"/>
+<rect x="52" y="241" width="10" height="10" rx="1.6" fill="#FBF3EC" class="pop" style="--d:480ms"/>
+<text x="96" y="254" text-anchor="start" fill="#9A0B10" font-size="24" letter-spacing="0" class="rise" style="--d:480ms">783c7ac</text>
+<text x="235" y="254" text-anchor="start" fill="#1E0B0C" font-size="24" letter-spacing="0" class="rise" style="--d:570ms">docs: refresh my GitHub project showcase</text>
+<text x="1234" y="254" text-anchor="end" fill="#7A5E5A" font-size="22" letter-spacing="0" class="rise" style="--d:610ms">last month</text>
+<rect x="47" y="293" width="20" height="20" rx="3.2" fill="#E1141A" class="pop" style="--d:720ms"/>
+<rect x="52" y="298" width="10" height="10" rx="1.6" fill="#FBF3EC" class="pop" style="--d:720ms"/>
+<text x="96" y="311" text-anchor="start" fill="#9A0B10" font-size="24" letter-spacing="0" class="rise" style="--d:720ms">90eadc0</text>
+<text x="235" y="311" text-anchor="start" fill="#1E0B0C" font-size="24" letter-spacing="0" class="rise" style="--d:810ms">init: start my full-stack journey</text>
+<text x="1234" y="311" text-anchor="end" fill="#7A5E5A" font-size="22" letter-spacing="0" class="rise" style="--d:850ms">2024</text>
+</svg>

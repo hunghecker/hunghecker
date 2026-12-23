@@ -1,0 +1,77 @@
+<svg id="still" xmlns="http://www.w3.org/2000/svg" width="630" height="275" viewBox="0 0 630 275" role="img">
+<title>E-ink — Design e-paper labels with text, QR codes and custom layouts. HTML, Canvas, E-paper</title>
+<style>
+@font-face{font-family:"JetBrains Mono";font-weight:600;src:url(data:font/woff2;base64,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) format("woff2")}
+text{font-family:"JetBrains Mono",monospace;font-weight:600;font-variant-ligatures:none}
+svg{--ink:#FF5A5E;--glow:#FBF3EC}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pop,.flip,.drop,.rise,.trace,.spark,.sweep,.fill {
+    transform-box:fill-box;transform-origin:center;
+    animation:pop 12s cubic-bezier(.24,.75,.26,1) var(--d,0ms) infinite both
+  }
+  .flip{animation-name:flip}
+  .drop{animation-name:drop}
+  .rise{animation-name:rise}
+  .trace{animation-name:trace;transform-origin:top}
+  .spark{animation-name:spark}
+  .sweep{animation-name:sweep}
+  .fill{animation-name:fill}
+}
+@media (prefers-reduced-motion: reduce) {
+  *{animation:none!important}
+}
+@keyframes pop {
+  0%,98%,100%{opacity:0;transform:scale(.15)}
+  2%{opacity:1;transform:scale(1.09)}
+  3.3%,94%{opacity:1;transform:scale(1)}
+}
+@keyframes rise {
+  0%,98%,100%{opacity:0;transform:translateY(6px)}
+  3%,94%{opacity:1;transform:translateY(0)}
+}
+@keyframes trace {
+  0%,98%,100%{transform:scaleY(0)}
+  8%,94%{transform:scaleY(1)}
+}
+@keyframes flip {
+  0%,98%,100%{opacity:0;transform:scaleX(.02) skewY(-7deg)}
+  3%,94%{opacity:1;transform:scaleX(1) skewY(0deg)}
+}
+@keyframes drop {
+  0%,98%,100%{opacity:0;transform:translateY(-24px)}
+  3%,94%{opacity:1;transform:translateY(0)}
+}
+@keyframes sweep {
+  0%,98%,100%{opacity:0;transform:scale(.4)}
+  2%,12%,20%,94%{opacity:1;transform:scale(1);fill:var(--ink)}
+  16%{opacity:1;transform:scale(1.06);fill:var(--glow)}
+}
+@keyframes spark {
+  0%,12%,100%{opacity:0;transform:scale(1)}
+  1.4%,7%{opacity:1;transform:scale(1.17)}
+}
+/* Some SVG image decoders omit the motion preference of the embedding page. */
+#still:target * { animation:none!important }
+@keyframes fill {
+  0%,98%,100%{opacity:0;transform:scaleY(.3)}
+  1.6%,94%{opacity:1;transform:scaleY(1)}
+}
+</style>
+<rect x="1" y="1" width="628" height="273" rx="22" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+<rect x="41" y="31" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:23ms"/><rect x="53" y="31" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:69ms"/><rect x="65" y="31" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:115ms"/><rect x="35" y="37" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:23ms"/><rect x="41" y="37" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:46ms"/><rect x="47" y="37" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:69ms"/><rect x="53" y="37" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:92ms"/><rect x="59" y="37" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:115ms"/><rect x="65" y="37" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:138ms"/><rect x="71" y="37" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:161ms"/><rect x="35" y="43" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:46ms"/><rect x="41" y="43" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:69ms"/><rect x="65" y="43" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:161ms"/><rect x="71" y="43" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:184ms"/><rect x="35" y="49" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:69ms"/><rect x="41" y="49" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:92ms"/><rect x="53" y="49" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:138ms"/><rect x="65" y="49" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:184ms"/><rect x="71" y="49" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:207ms"/><rect x="35" y="55" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:92ms"/><rect x="41" y="55" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:115ms"/><rect x="65" y="55" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:207ms"/><rect x="71" y="55" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:230ms"/><rect x="35" y="61" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:115ms"/><rect x="41" y="61" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:138ms"/><rect x="47" y="61" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:161ms"/><rect x="53" y="61" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:184ms"/><rect x="59" y="61" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:207ms"/><rect x="65" y="61" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:230ms"/><rect x="71" y="61" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:253ms"/><rect x="41" y="67" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:161ms"/><rect x="53" y="67" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:207ms"/><rect x="65" y="67" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:253ms"/>
+<rect x="568.57" y="34.29" width="4.97" height="4.97" rx="0.79" fill="#A98F8B" class="pop" style="--d:69ms"/><rect x="573.86" y="34.29" width="4.97" height="4.97" rx="0.79" fill="#A98F8B" class="pop" style="--d:92ms"/><rect x="579.14" y="34.29" width="4.97" height="4.97" rx="0.79" fill="#A98F8B" class="pop" style="--d:115ms"/><rect x="584.43" y="34.29" width="4.97" height="4.97" rx="0.79" fill="#A98F8B" class="pop" style="--d:138ms"/><rect x="589.71" y="34.29" width="4.97" height="4.97" rx="0.79" fill="#A98F8B" class="pop" style="--d:161ms"/><rect x="584.43" y="39.57" width="4.97" height="4.97" rx="0.79" fill="#A98F8B" class="pop" style="--d:161ms"/><rect x="589.71" y="39.57" width="4.97" height="4.97" rx="0.79" fill="#A98F8B" class="pop" style="--d:184ms"/><rect x="579.14" y="44.86" width="4.97" height="4.97" rx="0.79" fill="#A98F8B" class="pop" style="--d:161ms"/><rect x="589.71" y="44.86" width="4.97" height="4.97" rx="0.79" fill="#A98F8B" class="pop" style="--d:207ms"/><rect x="573.86" y="50.14" width="4.97" height="4.97" rx="0.79" fill="#A98F8B" class="pop" style="--d:161ms"/><rect x="589.71" y="50.14" width="4.97" height="4.97" rx="0.79" fill="#A98F8B" class="pop" style="--d:230ms"/><rect x="568.57" y="55.43" width="4.97" height="4.97" rx="0.79" fill="#A98F8B" class="pop" style="--d:161ms"/><rect x="589.71" y="55.43" width="4.97" height="4.97" rx="0.79" fill="#A98F8B" class="pop" style="--d:253ms"/><rect x="563.29" y="60.71" width="4.97" height="4.97" rx="0.79" fill="#A98F8B" class="pop" style="--d:161ms"/>
+<text x="96" y="62" text-anchor="start" fill="#FBF3EC" font-size="32" letter-spacing="0" class="rise" style="--d:100ms">E-ink</text>
+<text x="36" y="114" text-anchor="start" fill="#A98F8B" font-size="22" letter-spacing="0" class="rise" style="--d:250ms">Design e-paper labels with text, QR codes</text>
+<text x="36" y="145" text-anchor="start" fill="#A98F8B" font-size="22" letter-spacing="0" class="rise" style="--d:340ms">and custom layouts.</text>
+<rect x="38" y="218" width="16" height="16" rx="2.56" fill="#FF5A5E" class="pop" style="--d:350ms"/>
+<text x="66" y="233" text-anchor="start" fill="#FBF3EC" font-size="20" letter-spacing="0" class="rise" style="--d:420ms">HTML</text>
+<g class="rise" style="--d:640ms">
+<rect x="484.2" y="205" width="109.8" height="40" rx="8" fill="#24100F"/>
+<text x="539.1" y="232" text-anchor="middle" fill="#FF5A5E" font-size="19" letter-spacing="0">E-paper</text>
+</g>
+<g class="rise" style="--d:520ms">
+<rect x="373.8" y="205" width="98.4" height="40" rx="8" fill="#24100F"/>
+<text x="423" y="232" text-anchor="middle" fill="#FF5A5E" font-size="19" letter-spacing="0">Canvas</text>
+</g>
+</svg>

@@ -1,0 +1,77 @@
+<svg id="still" xmlns="http://www.w3.org/2000/svg" width="630" height="275" viewBox="0 0 630 275" role="img">
+<title>azt — Turn notes into quizzes with Gemini and share them by access code. TypeScript, React, Gemini</title>
+<style>
+@font-face{font-family:"JetBrains Mono";font-weight:600;src:url(data:font/woff2;base64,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) format("woff2")}
+text{font-family:"JetBrains Mono",monospace;font-weight:600;font-variant-ligatures:none}
+svg{--ink:#FF5A5E;--glow:#FBF3EC}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pop,.flip,.drop,.rise,.trace,.spark,.sweep,.fill {
+    transform-box:fill-box;transform-origin:center;
+    animation:pop 12s cubic-bezier(.24,.75,.26,1) var(--d,0ms) infinite both
+  }
+  .flip{animation-name:flip}
+  .drop{animation-name:drop}
+  .rise{animation-name:rise}
+  .trace{animation-name:trace;transform-origin:top}
+  .spark{animation-name:spark}
+  .sweep{animation-name:sweep}
+  .fill{animation-name:fill}
+}
+@media (prefers-reduced-motion: reduce) {
+  *{animation:none!important}
+}
+@keyframes pop {
+  0%,98%,100%{opacity:0;transform:scale(.15)}
+  2%{opacity:1;transform:scale(1.09)}
+  3.3%,94%{opacity:1;transform:scale(1)}
+}
+@keyframes rise {
+  0%,98%,100%{opacity:0;transform:translateY(6px)}
+  3%,94%{opacity:1;transform:translateY(0)}
+}
+@keyframes trace {
+  0%,98%,100%{transform:scaleY(0)}
+  8%,94%{transform:scaleY(1)}
+}
+@keyframes flip {
+  0%,98%,100%{opacity:0;transform:scaleX(.02) skewY(-7deg)}
+  3%,94%{opacity:1;transform:scaleX(1) skewY(0deg)}
+}
+@keyframes drop {
+  0%,98%,100%{opacity:0;transform:translateY(-24px)}
+  3%,94%{opacity:1;transform:translateY(0)}
+}
+@keyframes sweep {
+  0%,98%,100%{opacity:0;transform:scale(.4)}
+  2%,12%,20%,94%{opacity:1;transform:scale(1);fill:var(--ink)}
+  16%{opacity:1;transform:scale(1.06);fill:var(--glow)}
+}
+@keyframes spark {
+  0%,12%,100%{opacity:0;transform:scale(1)}
+  1.4%,7%{opacity:1;transform:scale(1.17)}
+}
+/* Some SVG image decoders omit the motion preference of the embedding page. */
+#still:target * { animation:none!important }
+@keyframes fill {
+  0%,98%,100%{opacity:0;transform:scaleY(.3)}
+  1.6%,94%{opacity:1;transform:scaleY(1)}
+}
+</style>
+<rect x="1" y="1" width="628" height="273" rx="22" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+<rect x="41" y="31" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:23ms"/><rect x="47" y="31" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:46ms"/><rect x="59" y="31" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:92ms"/><rect x="65" y="31" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:115ms"/><rect x="35" y="37" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:23ms"/><rect x="53" y="37" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:92ms"/><rect x="71" y="37" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:161ms"/><rect x="35" y="43" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:46ms"/><rect x="53" y="43" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:115ms"/><rect x="71" y="43" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:184ms"/><rect x="35" y="49" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:69ms"/><rect x="53" y="49" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:138ms"/><rect x="71" y="49" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:207ms"/><rect x="35" y="55" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:92ms"/><rect x="53" y="55" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:161ms"/><rect x="71" y="55" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:230ms"/><rect x="35" y="61" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:115ms"/><rect x="41" y="61" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:138ms"/><rect x="47" y="61" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:161ms"/><rect x="53" y="61" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:184ms"/><rect x="59" y="61" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:207ms"/><rect x="65" y="61" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:230ms"/><rect x="71" y="61" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:253ms"/><rect x="53" y="67" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:207ms"/>
+<rect x="568.57" y="34.29" width="4.97" height="4.97" rx="0.79" fill="#A98F8B" class="pop" style="--d:69ms"/><rect x="573.86" y="34.29" width="4.97" height="4.97" rx="0.79" fill="#A98F8B" class="pop" style="--d:92ms"/><rect x="579.14" y="34.29" width="4.97" height="4.97" rx="0.79" fill="#A98F8B" class="pop" style="--d:115ms"/><rect x="584.43" y="34.29" width="4.97" height="4.97" rx="0.79" fill="#A98F8B" class="pop" style="--d:138ms"/><rect x="589.71" y="34.29" width="4.97" height="4.97" rx="0.79" fill="#A98F8B" class="pop" style="--d:161ms"/><rect x="584.43" y="39.57" width="4.97" height="4.97" rx="0.79" fill="#A98F8B" class="pop" style="--d:161ms"/><rect x="589.71" y="39.57" width="4.97" height="4.97" rx="0.79" fill="#A98F8B" class="pop" style="--d:184ms"/><rect x="579.14" y="44.86" width="4.97" height="4.97" rx="0.79" fill="#A98F8B" class="pop" style="--d:161ms"/><rect x="589.71" y="44.86" width="4.97" height="4.97" rx="0.79" fill="#A98F8B" class="pop" style="--d:207ms"/><rect x="573.86" y="50.14" width="4.97" height="4.97" rx="0.79" fill="#A98F8B" class="pop" style="--d:161ms"/><rect x="589.71" y="50.14" width="4.97" height="4.97" rx="0.79" fill="#A98F8B" class="pop" style="--d:230ms"/><rect x="568.57" y="55.43" width="4.97" height="4.97" rx="0.79" fill="#A98F8B" class="pop" style="--d:161ms"/><rect x="589.71" y="55.43" width="4.97" height="4.97" rx="0.79" fill="#A98F8B" class="pop" style="--d:253ms"/><rect x="563.29" y="60.71" width="4.97" height="4.97" rx="0.79" fill="#A98F8B" class="pop" style="--d:161ms"/>
+<text x="96" y="62" text-anchor="start" fill="#FBF3EC" font-size="32" letter-spacing="0" class="rise" style="--d:100ms">azt</text>
+<text x="36" y="114" text-anchor="start" fill="#A98F8B" font-size="22" letter-spacing="0" class="rise" style="--d:250ms">Turn notes into quizzes with Gemini and</text>
+<text x="36" y="145" text-anchor="start" fill="#A98F8B" font-size="22" letter-spacing="0" class="rise" style="--d:340ms">share them by access code.</text>
+<rect x="38" y="218" width="16" height="16" rx="2.56" fill="#FF5A5E" class="pop" style="--d:350ms"/>
+<text x="66" y="233" text-anchor="start" fill="#FBF3EC" font-size="20" letter-spacing="0" class="rise" style="--d:420ms">TypeScript</text>
+<g class="rise" style="--d:640ms">
+<rect x="495.6" y="205" width="98.4" height="40" rx="8" fill="#24100F"/>
+<text x="544.8" y="232" text-anchor="middle" fill="#FF5A5E" font-size="19" letter-spacing="0">Gemini</text>
+</g>
+<g class="rise" style="--d:520ms">
+<rect x="396.6" y="205" width="87" height="40" rx="8" fill="#24100F"/>
+<text x="440.1" y="232" text-anchor="middle" fill="#FF5A5E" font-size="19" letter-spacing="0">React</text>
+</g>
+</svg>

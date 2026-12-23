@@ -1,0 +1,66 @@
+<svg id="still" xmlns="http://www.w3.org/2000/svg" width="300" height="96" viewBox="0 0 300 96" role="img">
+<title>Email — hungnongu99@gmail.com</title>
+<style>
+@font-face{font-family:"JetBrains Mono";font-weight:600;src:url(data:font/woff2;base64,d09GMgABAAAAAAOAAA8AAAAABugAAAMnAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhwoBmA/U1RBVDYATBEICoMwgmkLEgABNgIkAyAEIAWEHAcgG4oFyB6FcbMTlUql2RpzxWM44uH9/fTc98sky66yjW+mAOPnSZJe5uqnpwwav0w58qG8/DeT3SKpkZJIlyngU7/Ao8Qr0QD/zbynTtWMdZ4AJU8SimEu9BfL1nw0lO5JYwGVYGuvVF3iAUlBa72CyX5nrbYZExc97ugxJ0nuMeNOFqAGIBBSBEGuCCps6BSyl5pdDC0S4P8/YIiuXNFbjW6E7lboAR4/l8qxCFJIu5uHg8NxgcCIBxKUsTL8kf0t4BMpWrI//+5A9kO8eZCX5/eBtKSPwJgUQWihoIeAOfqgUncTwOWt0Ez0QVAMgoYBgAAkkIEeBgE9EuGgQgtFpRCIWv4DxZqTtDa0shUIQIE4HqsPKAFaoAgewTOoHVig/x0hNVuO1XfX4aS60CENJbt7ZOI+x/XCa+zMFQv2vl496y5ohbBe43dKZ90nhJ05gvFzhGNYoks56Lph19GXjB+NIHB5CUYTt6cb+KjSCjOxk53Z/lquZ46RiePcrKMYX9WjA8rY89ZK65exSnzULmkoz8lvLKtbEOBZ5+81ndepldVfUS3vkpX2djYYh8VUpbqUhaWGe6fOc//j6jGK3KuTRdtFiyN7GzG6zvX0ygk+c1B087F3ttshImwppJt89nP18PFPjRGcX/uFegVFZsdvUq2znWdhsdZ2fek6u7UFG40DvJ5cFvMOS1xcljjwi0GXkIACzTYMgGNIK8YABKSN5PvKDVfq9KO/ajHMB+Dr1taVrf3RjU8/o/470vK3fQUUEPCLIECD+2eyAAQbpdWoFLwKj6RzcZt7CgPfIKBkAS2HaURPy1BQMYpBctqAV68UEL4OA0rPVsCIpR6X2EDKSq6kwZtjFQFqzADXp9l4G4AF59q0ELTK0E3QTCRTRkGkotYtk0K3RJ0EolZdcrRp1cZHEYUWokRtmsmVUujURaSkvEC+AgUIoOWLkilRVCZeuJtKj2aCzpDHD3m+P0mbdgM6t0nzAvkL4hUvuGKAPJSvs6YbKcii7Ql6dFNr2zTguWdCfDrtukTy40dF1E2tRwNfMm1a+H0wr98JQg8M1vavEAgCAAA=) format("woff2")}
+text{font-family:"JetBrains Mono",monospace;font-weight:600;font-variant-ligatures:none}
+svg{--ink:#E1141A;--glow:#F08A80}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pop,.flip,.drop,.rise,.trace,.spark,.sweep,.fill {
+    transform-box:fill-box;transform-origin:center;
+    animation:pop 12s cubic-bezier(.24,.75,.26,1) var(--d,0ms) infinite both
+  }
+  .flip{animation-name:flip}
+  .drop{animation-name:drop}
+  .rise{animation-name:rise}
+  .trace{animation-name:trace;transform-origin:top}
+  .spark{animation-name:spark}
+  .sweep{animation-name:sweep}
+  .fill{animation-name:fill}
+}
+@media (prefers-reduced-motion: reduce) {
+  *{animation:none!important}
+}
+@keyframes pop {
+  0%,98%,100%{opacity:0;transform:scale(.15)}
+  2%{opacity:1;transform:scale(1.09)}
+  3.3%,94%{opacity:1;transform:scale(1)}
+}
+@keyframes rise {
+  0%,98%,100%{opacity:0;transform:translateY(6px)}
+  3%,94%{opacity:1;transform:translateY(0)}
+}
+@keyframes trace {
+  0%,98%,100%{transform:scaleY(0)}
+  8%,94%{transform:scaleY(1)}
+}
+@keyframes flip {
+  0%,98%,100%{opacity:0;transform:scaleX(.02) skewY(-7deg)}
+  3%,94%{opacity:1;transform:scaleX(1) skewY(0deg)}
+}
+@keyframes drop {
+  0%,98%,100%{opacity:0;transform:translateY(-24px)}
+  3%,94%{opacity:1;transform:translateY(0)}
+}
+@keyframes sweep {
+  0%,98%,100%{opacity:0;transform:scale(.4)}
+  2%,12%,20%,94%{opacity:1;transform:scale(1);fill:var(--ink)}
+  16%{opacity:1;transform:scale(1.06);fill:var(--glow)}
+}
+@keyframes spark {
+  0%,12%,100%{opacity:0;transform:scale(1)}
+  1.4%,7%{opacity:1;transform:scale(1.17)}
+}
+/* Some SVG image decoders omit the motion preference of the embedding page. */
+#still:target * { animation:none!important }
+@keyframes fill {
+  0%,98%,100%{opacity:0;transform:scaleY(.3)}
+  1.6%,94%{opacity:1;transform:scaleY(1)}
+}
+</style>
+<rect x="1" y="1" width="298" height="94" rx="22" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
+<g class="flip" style="--d:0ms">
+<g transform="translate(85 29) scale(1.5833333333333333)"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" fill="#9A0B10"/></g>
+<text x="140" y="57" text-anchor="start" fill="#1E0B0C" font-size="25" letter-spacing="0">Email</text>
+</g>
+</svg>

@@ -1,0 +1,225 @@
+{
+  "username": "hunghecker",
+  "name": "QUOC HUNG",
+  "role": "Full stack claude and chatgpt:))",
+  "location": "THAI NGUYEN,VIET NAM",
+  "photo": {
+    "path": "./avatar.jpg",
+    "source": "https://avatars.githubusercontent.com/u/123168303?v=4&s=600",
+    "crop": [
+      74,
+      64,
+      318
+    ],
+    "outline": [
+      [34, -52],
+      [286, -52],
+      [319, -12],
+      [314, 75],
+      [293, 150],
+      [265, 221],
+      [246, 185],
+      [245, 245],
+      [227, 226],
+      [223, 275],
+      [249, 315],
+      [287, 328],
+      [55, 328],
+      [95, 300],
+      [105, 252],
+      [90, 262],
+      [75, 224],
+      [46, 200],
+      [35, 174],
+      [9, 191],
+      [14, 153],
+      [-9, 117],
+      [-8, 14]
+    ]
+  },
+  "about": [
+    {
+      "message": "feat: build Haruna Music for web and desktop",
+      "date": "today"
+    },
+    {
+      "message": "learn: explore audio streaming with Rust",
+      "date": "this week"
+    },
+    {
+      "message": "docs: refresh my GitHub project showcase",
+      "date": "last month"
+    },
+    {
+      "message": "init: start my full-stack journey",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    },
+    {
+      "name": "Next.js",
+      "icon": "nextdotjs"
+    },
+    {
+      "name": "Node.js",
+      "icon": "nodedotjs"
+    },
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "Rust",
+      "icon": "rust"
+    },
+    {
+      "name": "C++",
+      "icon": "cplusplus"
+    },
+    {
+      "name": "HTML",
+      "icon": "html5"
+    },
+    {
+      "name": "CSS",
+      "icon": "css"
+    },
+    {
+      "name": "Tailwind",
+      "icon": "tailwindcss"
+    },
+    {
+      "name": "Supabase",
+      "icon": "supabase"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    },
+    {
+      "name": "Linux",
+      "icon": "linux"
+    },
+    {
+      "name": "Vercel",
+      "icon": "vercel"
+    },
+    {
+      "name": "FFmpeg",
+      "icon": "ffmpeg"
+    }
+  ],
+  "projects": [
+    {
+      "name": "haruna-music",
+      "description": "Stream music and play local tracks on the web, Windows and Android.",
+      "language": "TypeScript",
+      "tags": [
+        "React",
+        "Vite",
+        "Audio"
+      ],
+      "icon": "music",
+      "url": "https://github.com/hunghecker/haruna-music"
+    },
+    {
+      "name": "azt",
+      "description": "Turn notes into quizzes with Gemini and share them by access code.",
+      "language": "TypeScript",
+      "tags": [
+        "React",
+        "Gemini"
+      ],
+      "icon": "book",
+      "url": "https://github.com/hunghecker/azt"
+    },
+    {
+      "name": "E-ink",
+      "description": "Design e-paper labels with text, QR codes and custom layouts.",
+      "language": "HTML",
+      "tags": [
+        "Canvas",
+        "E-paper"
+      ],
+      "icon": "chip",
+      "url": "https://github.com/hunghecker/E-ink"
+    },
+    {
+      "name": "ninjaschool-adr",
+      "description": "Bring a J2ME game to Android with LAN and Bluetooth multiplayer.",
+      "language": "Shell",
+      "tags": [
+        "Android",
+        "J2ME"
+      ],
+      "icon": "gamepad",
+      "url": "https://github.com/hunghecker/ninjaschool-adr"
+    }
+  ],
+  "links": [
+    {
+      "name": "Email",
+      "icon": "gmail",
+      "url": "mailto:hungnongu99@gmail.com"
+    },
+    {
+      "name": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/hunghecker"
+    },
+    {
+      "name": "Instagram",
+      "icon": "instagram",
+      "url": "https://www.instagram.com/hungnongu99/"
+    },
+    {
+      "name": "Facebook",
+      "icon": "facebook",
+      "url": "https://www.facebook.com/hungnongu99"
+    }
+  ],
+  "footer": {
+    "command": "git push origin main",
+    "status": "Everything up-to-date"
+  },
+  "themes": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": [
+        "#F1E2DD",
+        "#F7C6BF",
+        "#F08A80",
+        "#E1141A",
+        "#9A0B10"
+      ]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": [
+        "#24100F",
+        "#5A0D12",
+        "#9A1218",
+        "#E1141A",
+        "#FF5A5E"
+      ]
+    }
+  }
+}

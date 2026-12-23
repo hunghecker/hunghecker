@@ -1,0 +1,116 @@
+<svg id="still" xmlns="http://www.w3.org/2000/svg" width="1280" height="110" viewBox="0 0 1280 110" role="img">
+<title>git push origin main — Everything up-to-date</title>
+<style>
+@font-face{font-family:"JetBrains Mono";font-weight:600;src:url(data:font/woff2;base64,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) format("woff2")}
+text{font-family:"JetBrains Mono",monospace;font-weight:600;font-variant-ligatures:none}
+svg{--ink:#FF5A5E;--glow:#FBF3EC}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pop,.flip,.drop,.rise,.trace,.spark,.sweep,.fill {
+    transform-box:fill-box;transform-origin:center;
+    animation:pop 12s cubic-bezier(.24,.75,.26,1) var(--d,0ms) infinite both
+  }
+  .flip{animation-name:flip}
+  .drop{animation-name:drop}
+  .rise{animation-name:rise}
+  .trace{animation-name:trace;transform-origin:top}
+  .spark{animation-name:spark}
+  .sweep{animation-name:sweep}
+  .fill{animation-name:fill}
+}
+@media (prefers-reduced-motion: reduce) {
+  *{animation:none!important}
+}
+@keyframes pop {
+  0%,98%,100%{opacity:0;transform:scale(.15)}
+  2%{opacity:1;transform:scale(1.09)}
+  3.3%,94%{opacity:1;transform:scale(1)}
+}
+@keyframes rise {
+  0%,98%,100%{opacity:0;transform:translateY(6px)}
+  3%,94%{opacity:1;transform:translateY(0)}
+}
+@keyframes trace {
+  0%,98%,100%{transform:scaleY(0)}
+  8%,94%{transform:scaleY(1)}
+}
+@keyframes flip {
+  0%,98%,100%{opacity:0;transform:scaleX(.02) skewY(-7deg)}
+  3%,94%{opacity:1;transform:scaleX(1) skewY(0deg)}
+}
+@keyframes drop {
+  0%,98%,100%{opacity:0;transform:translateY(-24px)}
+  3%,94%{opacity:1;transform:translateY(0)}
+}
+@keyframes sweep {
+  0%,98%,100%{opacity:0;transform:scale(.4)}
+  2%,12%,20%,94%{opacity:1;transform:scale(1);fill:var(--ink)}
+  16%{opacity:1;transform:scale(1.06);fill:var(--glow)}
+}
+@keyframes spark {
+  0%,12%,100%{opacity:0;transform:scale(1)}
+  1.4%,7%{opacity:1;transform:scale(1.17)}
+}
+/* Some SVG image decoders omit the motion preference of the embedding page. */
+#still:target * { animation:none!important }
+@keyframes fill {
+  0%,98%,100%{opacity:0;transform:scaleY(.3)}
+  1.6%,94%{opacity:1;transform:scaleY(1)}
+}
+</style>
+<rect x="1" y="1" width="1278" height="108" rx="22" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+<rect x="41" y="40" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:46ms"/><rect x="47" y="46" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:92ms"/><rect x="53" y="52" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:138ms"/><rect x="47" y="58" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:138ms"/><rect x="41" y="64" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:138ms"/><rect x="59" y="64" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:207ms"/><rect x="65" y="64" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:230ms"/><rect x="71" y="64" width="5.64" height="5.64" rx="0.9" fill="#FF5A5E" class="pop" style="--d:253ms"/>
+<text x="96" y="64" text-anchor="start" fill="#FBF3EC" font-size="24" letter-spacing="0">git push origin main</text>
+<rect x="437" y="48" width="14" height="14" rx="2.24" fill="#24100F"/>
+<rect x="437" y="48" width="14" height="14" rx="2.24" fill="#FF5A5E" class="fill" style="--d:0ms"/>
+<rect x="455" y="48" width="14" height="14" rx="2.24" fill="#24100F"/>
+<rect x="455" y="48" width="14" height="14" rx="2.24" fill="#FF5A5E" class="fill" style="--d:65ms"/>
+<rect x="473" y="48" width="14" height="14" rx="2.24" fill="#24100F"/>
+<rect x="473" y="48" width="14" height="14" rx="2.24" fill="#FF5A5E" class="fill" style="--d:130ms"/>
+<rect x="491" y="48" width="14" height="14" rx="2.24" fill="#24100F"/>
+<rect x="491" y="48" width="14" height="14" rx="2.24" fill="#FF5A5E" class="fill" style="--d:195ms"/>
+<rect x="509" y="48" width="14" height="14" rx="2.24" fill="#24100F"/>
+<rect x="509" y="48" width="14" height="14" rx="2.24" fill="#FF5A5E" class="fill" style="--d:260ms"/>
+<rect x="527" y="48" width="14" height="14" rx="2.24" fill="#24100F"/>
+<rect x="527" y="48" width="14" height="14" rx="2.24" fill="#FF5A5E" class="fill" style="--d:325ms"/>
+<rect x="545" y="48" width="14" height="14" rx="2.24" fill="#24100F"/>
+<rect x="545" y="48" width="14" height="14" rx="2.24" fill="#FF5A5E" class="fill" style="--d:390ms"/>
+<rect x="563" y="48" width="14" height="14" rx="2.24" fill="#24100F"/>
+<rect x="563" y="48" width="14" height="14" rx="2.24" fill="#FF5A5E" class="fill" style="--d:455ms"/>
+<rect x="581" y="48" width="14" height="14" rx="2.24" fill="#24100F"/>
+<rect x="581" y="48" width="14" height="14" rx="2.24" fill="#FF5A5E" class="fill" style="--d:520ms"/>
+<rect x="599" y="48" width="14" height="14" rx="2.24" fill="#24100F"/>
+<rect x="599" y="48" width="14" height="14" rx="2.24" fill="#FF5A5E" class="fill" style="--d:585ms"/>
+<rect x="617" y="48" width="14" height="14" rx="2.24" fill="#24100F"/>
+<rect x="617" y="48" width="14" height="14" rx="2.24" fill="#FF5A5E" class="fill" style="--d:650ms"/>
+<rect x="635" y="48" width="14" height="14" rx="2.24" fill="#24100F"/>
+<rect x="635" y="48" width="14" height="14" rx="2.24" fill="#FF5A5E" class="fill" style="--d:715ms"/>
+<rect x="653" y="48" width="14" height="14" rx="2.24" fill="#24100F"/>
+<rect x="653" y="48" width="14" height="14" rx="2.24" fill="#FF5A5E" class="fill" style="--d:780ms"/>
+<rect x="671" y="48" width="14" height="14" rx="2.24" fill="#24100F"/>
+<rect x="671" y="48" width="14" height="14" rx="2.24" fill="#FF5A5E" class="fill" style="--d:845ms"/>
+<rect x="689" y="48" width="14" height="14" rx="2.24" fill="#24100F"/>
+<rect x="689" y="48" width="14" height="14" rx="2.24" fill="#FF5A5E" class="fill" style="--d:910ms"/>
+<rect x="707" y="48" width="14" height="14" rx="2.24" fill="#24100F"/>
+<rect x="707" y="48" width="14" height="14" rx="2.24" fill="#FF5A5E" class="fill" style="--d:975ms"/>
+<rect x="725" y="48" width="14" height="14" rx="2.24" fill="#24100F"/>
+<rect x="725" y="48" width="14" height="14" rx="2.24" fill="#FF5A5E" class="fill" style="--d:1040ms"/>
+<rect x="743" y="48" width="14" height="14" rx="2.24" fill="#24100F"/>
+<rect x="743" y="48" width="14" height="14" rx="2.24" fill="#FF5A5E" class="fill" style="--d:1105ms"/>
+<rect x="761" y="48" width="14" height="14" rx="2.24" fill="#24100F"/>
+<rect x="761" y="48" width="14" height="14" rx="2.24" fill="#FF5A5E" class="fill" style="--d:1170ms"/>
+<rect x="779" y="48" width="14" height="14" rx="2.24" fill="#24100F"/>
+<rect x="779" y="48" width="14" height="14" rx="2.24" fill="#FF5A5E" class="fill" style="--d:1235ms"/>
+<rect x="797" y="48" width="14" height="14" rx="2.24" fill="#24100F"/>
+<rect x="797" y="48" width="14" height="14" rx="2.24" fill="#FF5A5E" class="fill" style="--d:1300ms"/>
+<rect x="815" y="48" width="14" height="14" rx="2.24" fill="#24100F"/>
+<rect x="815" y="48" width="14" height="14" rx="2.24" fill="#FF5A5E" class="fill" style="--d:1365ms"/>
+<rect x="833" y="48" width="14" height="14" rx="2.24" fill="#24100F"/>
+<rect x="833" y="48" width="14" height="14" rx="2.24" fill="#FF5A5E" class="fill" style="--d:1430ms"/>
+<rect x="851" y="48" width="14" height="14" rx="2.24" fill="#24100F"/>
+<rect x="851" y="48" width="14" height="14" rx="2.24" fill="#FF5A5E" class="fill" style="--d:1495ms"/>
+<rect x="869" y="48" width="14" height="14" rx="2.24" fill="#24100F"/>
+<rect x="869" y="48" width="14" height="14" rx="2.24" fill="#FF5A5E" class="fill" style="--d:1560ms"/>
+<rect x="930.71" y="44.29" width="4.03" height="4.03" rx="0.64" fill="#FF5A5E" class="pop" style="--d:1681ms"/><rect x="926.43" y="48.57" width="4.03" height="4.03" rx="0.64" fill="#FF5A5E" class="pop" style="--d:1681ms"/><rect x="930.71" y="48.57" width="4.03" height="4.03" rx="0.64" fill="#FF5A5E" class="pop" style="--d:1704ms"/><rect x="905" y="52.86" width="4.03" height="4.03" rx="0.64" fill="#FF5A5E" class="pop" style="--d:1589ms"/><rect x="922.14" y="52.86" width="4.03" height="4.03" rx="0.64" fill="#FF5A5E" class="pop" style="--d:1681ms"/><rect x="926.43" y="52.86" width="4.03" height="4.03" rx="0.64" fill="#FF5A5E" class="pop" style="--d:1704ms"/><rect x="905" y="57.14" width="4.03" height="4.03" rx="0.64" fill="#FF5A5E" class="pop" style="--d:1612ms"/><rect x="909.29" y="57.14" width="4.03" height="4.03" rx="0.64" fill="#FF5A5E" class="pop" style="--d:1635ms"/><rect x="917.86" y="57.14" width="4.03" height="4.03" rx="0.64" fill="#FF5A5E" class="pop" style="--d:1681ms"/><rect x="922.14" y="57.14" width="4.03" height="4.03" rx="0.64" fill="#FF5A5E" class="pop" style="--d:1704ms"/><rect x="909.29" y="61.43" width="4.03" height="4.03" rx="0.64" fill="#FF5A5E" class="pop" style="--d:1658ms"/><rect x="913.57" y="61.43" width="4.03" height="4.03" rx="0.64" fill="#FF5A5E" class="pop" style="--d:1681ms"/><rect x="917.86" y="61.43" width="4.03" height="4.03" rx="0.64" fill="#FF5A5E" class="pop" style="--d:1704ms"/><rect x="913.57" y="65.71" width="4.03" height="4.03" rx="0.64" fill="#FF5A5E" class="pop" style="--d:1704ms"/>
+<text x="1241" y="63" text-anchor="end" fill="#A98F8B" font-size="22" letter-spacing="0" class="rise" style="--d:1750ms">Everything up-to-date</text>
+</svg>

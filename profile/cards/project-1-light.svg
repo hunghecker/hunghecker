@@ -1,0 +1,81 @@
+<svg id="still" xmlns="http://www.w3.org/2000/svg" width="630" height="275" viewBox="0 0 630 275" role="img">
+<title>haruna-music — Stream music and play local tracks on the web, Windows and Android. TypeScript, React, Vite, Audio</title>
+<style>
+@font-face{font-family:"JetBrains Mono";font-weight:600;src:url(data:font/woff2;base64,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) format("woff2")}
+text{font-family:"JetBrains Mono",monospace;font-weight:600;font-variant-ligatures:none}
+svg{--ink:#E1141A;--glow:#F08A80}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pop,.flip,.drop,.rise,.trace,.spark,.sweep,.fill {
+    transform-box:fill-box;transform-origin:center;
+    animation:pop 12s cubic-bezier(.24,.75,.26,1) var(--d,0ms) infinite both
+  }
+  .flip{animation-name:flip}
+  .drop{animation-name:drop}
+  .rise{animation-name:rise}
+  .trace{animation-name:trace;transform-origin:top}
+  .spark{animation-name:spark}
+  .sweep{animation-name:sweep}
+  .fill{animation-name:fill}
+}
+@media (prefers-reduced-motion: reduce) {
+  *{animation:none!important}
+}
+@keyframes pop {
+  0%,98%,100%{opacity:0;transform:scale(.15)}
+  2%{opacity:1;transform:scale(1.09)}
+  3.3%,94%{opacity:1;transform:scale(1)}
+}
+@keyframes rise {
+  0%,98%,100%{opacity:0;transform:translateY(6px)}
+  3%,94%{opacity:1;transform:translateY(0)}
+}
+@keyframes trace {
+  0%,98%,100%{transform:scaleY(0)}
+  8%,94%{transform:scaleY(1)}
+}
+@keyframes flip {
+  0%,98%,100%{opacity:0;transform:scaleX(.02) skewY(-7deg)}
+  3%,94%{opacity:1;transform:scaleX(1) skewY(0deg)}
+}
+@keyframes drop {
+  0%,98%,100%{opacity:0;transform:translateY(-24px)}
+  3%,94%{opacity:1;transform:translateY(0)}
+}
+@keyframes sweep {
+  0%,98%,100%{opacity:0;transform:scale(.4)}
+  2%,12%,20%,94%{opacity:1;transform:scale(1);fill:var(--ink)}
+  16%{opacity:1;transform:scale(1.06);fill:var(--glow)}
+}
+@keyframes spark {
+  0%,12%,100%{opacity:0;transform:scale(1)}
+  1.4%,7%{opacity:1;transform:scale(1.17)}
+}
+/* Some SVG image decoders omit the motion preference of the embedding page. */
+#still:target * { animation:none!important }
+@keyframes fill {
+  0%,98%,100%{opacity:0;transform:scaleY(.3)}
+  1.6%,94%{opacity:1;transform:scaleY(1)}
+}
+</style>
+<rect x="1" y="1" width="628" height="273" rx="22" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
+<rect x="53" y="31" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:69ms"/><rect x="59" y="31" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:92ms"/><rect x="65" y="31" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:115ms"/><rect x="71" y="31" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:138ms"/><rect x="53" y="37" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:92ms"/><rect x="71" y="37" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:161ms"/><rect x="53" y="43" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:115ms"/><rect x="71" y="43" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:184ms"/><rect x="53" y="49" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:138ms"/><rect x="71" y="49" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:207ms"/><rect x="53" y="55" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:161ms"/><rect x="65" y="55" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:207ms"/><rect x="71" y="55" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:230ms"/><rect x="41" y="61" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:138ms"/><rect x="47" y="61" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:161ms"/><rect x="53" y="61" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:184ms"/><rect x="65" y="61" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:230ms"/><rect x="71" y="61" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:253ms"/><rect x="41" y="67" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:161ms"/><rect x="47" y="67" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:184ms"/><rect x="53" y="67" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:207ms"/>
+<rect x="568.57" y="34.29" width="4.97" height="4.97" rx="0.79" fill="#7A5E5A" class="pop" style="--d:69ms"/><rect x="573.86" y="34.29" width="4.97" height="4.97" rx="0.79" fill="#7A5E5A" class="pop" style="--d:92ms"/><rect x="579.14" y="34.29" width="4.97" height="4.97" rx="0.79" fill="#7A5E5A" class="pop" style="--d:115ms"/><rect x="584.43" y="34.29" width="4.97" height="4.97" rx="0.79" fill="#7A5E5A" class="pop" style="--d:138ms"/><rect x="589.71" y="34.29" width="4.97" height="4.97" rx="0.79" fill="#7A5E5A" class="pop" style="--d:161ms"/><rect x="584.43" y="39.57" width="4.97" height="4.97" rx="0.79" fill="#7A5E5A" class="pop" style="--d:161ms"/><rect x="589.71" y="39.57" width="4.97" height="4.97" rx="0.79" fill="#7A5E5A" class="pop" style="--d:184ms"/><rect x="579.14" y="44.86" width="4.97" height="4.97" rx="0.79" fill="#7A5E5A" class="pop" style="--d:161ms"/><rect x="589.71" y="44.86" width="4.97" height="4.97" rx="0.79" fill="#7A5E5A" class="pop" style="--d:207ms"/><rect x="573.86" y="50.14" width="4.97" height="4.97" rx="0.79" fill="#7A5E5A" class="pop" style="--d:161ms"/><rect x="589.71" y="50.14" width="4.97" height="4.97" rx="0.79" fill="#7A5E5A" class="pop" style="--d:230ms"/><rect x="568.57" y="55.43" width="4.97" height="4.97" rx="0.79" fill="#7A5E5A" class="pop" style="--d:161ms"/><rect x="589.71" y="55.43" width="4.97" height="4.97" rx="0.79" fill="#7A5E5A" class="pop" style="--d:253ms"/><rect x="563.29" y="60.71" width="4.97" height="4.97" rx="0.79" fill="#7A5E5A" class="pop" style="--d:161ms"/>
+<text x="96" y="62" text-anchor="start" fill="#1E0B0C" font-size="32" letter-spacing="0" class="rise" style="--d:100ms">haruna-music</text>
+<text x="36" y="114" text-anchor="start" fill="#7A5E5A" font-size="22" letter-spacing="0" class="rise" style="--d:250ms">Stream music and play local tracks on the</text>
+<text x="36" y="145" text-anchor="start" fill="#7A5E5A" font-size="22" letter-spacing="0" class="rise" style="--d:340ms">web, Windows and Android.</text>
+<rect x="38" y="218" width="16" height="16" rx="2.56" fill="#E1141A" class="pop" style="--d:350ms"/>
+<text x="66" y="233" text-anchor="start" fill="#1E0B0C" font-size="20" letter-spacing="0" class="rise" style="--d:420ms">TypeScript</text>
+<g class="rise" style="--d:760ms">
+<rect x="507" y="205" width="87" height="40" rx="8" fill="#F1E2DD"/>
+<text x="550.5" y="232" text-anchor="middle" fill="#9A0B10" font-size="19" letter-spacing="0">Audio</text>
+</g>
+<g class="rise" style="--d:640ms">
+<rect x="419.4" y="205" width="75.6" height="40" rx="8" fill="#F1E2DD"/>
+<text x="457.2" y="232" text-anchor="middle" fill="#9A0B10" font-size="19" letter-spacing="0">Vite</text>
+</g>
+<g class="rise" style="--d:520ms">
+<rect x="320.4" y="205" width="87" height="40" rx="8" fill="#F1E2DD"/>
+<text x="363.9" y="232" text-anchor="middle" fill="#9A0B10" font-size="19" letter-spacing="0">React</text>
+</g>
+</svg>

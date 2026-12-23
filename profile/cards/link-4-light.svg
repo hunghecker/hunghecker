@@ -1,0 +1,66 @@
+<svg id="still" xmlns="http://www.w3.org/2000/svg" width="300" height="96" viewBox="0 0 300 96" role="img">
+<title>Facebook — https://www.facebook.com/hungnongu99</title>
+<style>
+@font-face{font-family:"JetBrains Mono";font-weight:600;src:url(data:font/woff2;base64,d09GMgABAAAAAAQgAA8AAAAAB5QAAAPJAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiAbHhwoBmA/U1RBVDYAVBEICoRchAgLEgABNgIkAxIEIAWEHAcgGycGUVQwGsm+OrDBmPZgHfhZisyWwy3NMl6xjNPjkpWDrTCsILqmpAxfg/hep+37tgOyc4hBZFmTKCQfADncpaiOuMSKuSivaImAWEv37kPk4jJRgKgIqKiaWhS2jki4CkMsy5octeb1d77+B9gtC7k43d90QFkIgUiIiTWxzpev//11YVCTG5zqVqEGl77QyFD2/987/b+2B1aPJMo4mhP/bUxcg+YGygJcA9vHnzcANy3AtGHsApfwcwS4AIAQvoSAg2aLhiMdXd3D/NgB/wVa+OHCqW9XbS+c2LUM0Ieyh+MoigPqQsiDms0yKzlogYI/RVTsrG4DT3SxIn/+vUJ78aAgk1xNVFb4AQI5COFHgTUEhFKn19ZPBMA8sbAdpBKKjVBBGgABoIANrGEjYA27QuDiR7ErpzOMs/4L5YZy37mNtZlxAQuE9MNPBeAHYAVwgqfwH5jtHBTly9n+tYStdDqXwWvJq7hERwBJwBHDtgtf5fzLmSgnjtqF/YaEt28TLz4IE0SLad7bO98k0Lxbx4+H+izLpSREOxm22GI6rcQny4krt5yh5HMJlmTl451t1LJK4+zQtT3x1asW3xeSarm7zaap4RFjRp3K6fcoTmj5BKCzfKVi9Elbf4+2s+8qtpOdPLPYWdc41jGwmBQ9kKiczh36pc509bp36e17dw6v9uT1lIcVMqKZavl85J+sPsoo4b6aYu9Gc9fPk3N1zHuD/TUlLbpncGlwyXPIndJ2z7m9jsRp15xrGiimazXFO1g0V1zTiA4SNQ6YqnwidmSlvai64npZWbqo7lblsyb5dKykegYL5wo9CbSGy9yZQ+utMYEb3jhrYpcrcrZlY3h7YM6Xccu//jdDd3LQe/HnqY27K5zpfuv9y9cAIoUq9hZjCYZIuY65RdOEfm4jdeLxepecKZe9Xo/lTQAEqKqocw+r6+ZSG34rEvkO/HpxDSX1w7Mf1/+vcLxulQ8FQPDXJVDSwvmXDoSllfJ/dWuVrVG1ai2qCfCzKM59Mb3xbBTQHGUjUfHggY8pEvHuI2WZi8gm32i9vR05bFIv8BErOCmAyzpIpjK1y06jgWaWSUOmVNltyASTroPBNGLUbtUMuxXbaYhpyi51LFMscVoYJpmKWSa4tTPstIupfRooWbxkSZK08ctRrVjOnGTzYiP2mDBk5yhzIBcemFvC4nHAztP4AyVLdCFQa4kwKpkPGu3E/jEGfSwU2RP6R1l29tJFzrnfbh67ZEuQYISpNcUew+LpN9wqYYV2E+7AF8XGEu//JAMB) format("woff2")}
+text{font-family:"JetBrains Mono",monospace;font-weight:600;font-variant-ligatures:none}
+svg{--ink:#E1141A;--glow:#F08A80}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pop,.flip,.drop,.rise,.trace,.spark,.sweep,.fill {
+    transform-box:fill-box;transform-origin:center;
+    animation:pop 12s cubic-bezier(.24,.75,.26,1) var(--d,0ms) infinite both
+  }
+  .flip{animation-name:flip}
+  .drop{animation-name:drop}
+  .rise{animation-name:rise}
+  .trace{animation-name:trace;transform-origin:top}
+  .spark{animation-name:spark}
+  .sweep{animation-name:sweep}
+  .fill{animation-name:fill}
+}
+@media (prefers-reduced-motion: reduce) {
+  *{animation:none!important}
+}
+@keyframes pop {
+  0%,98%,100%{opacity:0;transform:scale(.15)}
+  2%{opacity:1;transform:scale(1.09)}
+  3.3%,94%{opacity:1;transform:scale(1)}
+}
+@keyframes rise {
+  0%,98%,100%{opacity:0;transform:translateY(6px)}
+  3%,94%{opacity:1;transform:translateY(0)}
+}
+@keyframes trace {
+  0%,98%,100%{transform:scaleY(0)}
+  8%,94%{transform:scaleY(1)}
+}
+@keyframes flip {
+  0%,98%,100%{opacity:0;transform:scaleX(.02) skewY(-7deg)}
+  3%,94%{opacity:1;transform:scaleX(1) skewY(0deg)}
+}
+@keyframes drop {
+  0%,98%,100%{opacity:0;transform:translateY(-24px)}
+  3%,94%{opacity:1;transform:translateY(0)}
+}
+@keyframes sweep {
+  0%,98%,100%{opacity:0;transform:scale(.4)}
+  2%,12%,20%,94%{opacity:1;transform:scale(1);fill:var(--ink)}
+  16%{opacity:1;transform:scale(1.06);fill:var(--glow)}
+}
+@keyframes spark {
+  0%,12%,100%{opacity:0;transform:scale(1)}
+  1.4%,7%{opacity:1;transform:scale(1.17)}
+}
+/* Some SVG image decoders omit the motion preference of the embedding page. */
+#still:target * { animation:none!important }
+@keyframes fill {
+  0%,98%,100%{opacity:0;transform:scaleY(.3)}
+  1.6%,94%{opacity:1;transform:scaleY(1)}
+}
+</style>
+<rect x="1" y="1" width="298" height="94" rx="22" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
+<g class="flip" style="--d:330ms">
+<g transform="translate(62.5 29) scale(1.5833333333333333)"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z" fill="#9A0B10"/></g>
+<text x="117.5" y="57" text-anchor="start" fill="#1E0B0C" font-size="25" letter-spacing="0">Facebook</text>
+</g>
+</svg>

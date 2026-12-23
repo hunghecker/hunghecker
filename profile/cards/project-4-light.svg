@@ -1,0 +1,77 @@
+<svg id="still" xmlns="http://www.w3.org/2000/svg" width="630" height="275" viewBox="0 0 630 275" role="img">
+<title>ninjaschool-adr — Bring a J2ME game to Android with LAN and Bluetooth multiplayer. Shell, Android, J2ME</title>
+<style>
+@font-face{font-family:"JetBrains Mono";font-weight:600;src:url(data:font/woff2;base64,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) format("woff2")}
+text{font-family:"JetBrains Mono",monospace;font-weight:600;font-variant-ligatures:none}
+svg{--ink:#E1141A;--glow:#F08A80}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pop,.flip,.drop,.rise,.trace,.spark,.sweep,.fill {
+    transform-box:fill-box;transform-origin:center;
+    animation:pop 12s cubic-bezier(.24,.75,.26,1) var(--d,0ms) infinite both
+  }
+  .flip{animation-name:flip}
+  .drop{animation-name:drop}
+  .rise{animation-name:rise}
+  .trace{animation-name:trace;transform-origin:top}
+  .spark{animation-name:spark}
+  .sweep{animation-name:sweep}
+  .fill{animation-name:fill}
+}
+@media (prefers-reduced-motion: reduce) {
+  *{animation:none!important}
+}
+@keyframes pop {
+  0%,98%,100%{opacity:0;transform:scale(.15)}
+  2%{opacity:1;transform:scale(1.09)}
+  3.3%,94%{opacity:1;transform:scale(1)}
+}
+@keyframes rise {
+  0%,98%,100%{opacity:0;transform:translateY(6px)}
+  3%,94%{opacity:1;transform:translateY(0)}
+}
+@keyframes trace {
+  0%,98%,100%{transform:scaleY(0)}
+  8%,94%{transform:scaleY(1)}
+}
+@keyframes flip {
+  0%,98%,100%{opacity:0;transform:scaleX(.02) skewY(-7deg)}
+  3%,94%{opacity:1;transform:scaleX(1) skewY(0deg)}
+}
+@keyframes drop {
+  0%,98%,100%{opacity:0;transform:translateY(-24px)}
+  3%,94%{opacity:1;transform:translateY(0)}
+}
+@keyframes sweep {
+  0%,98%,100%{opacity:0;transform:scale(.4)}
+  2%,12%,20%,94%{opacity:1;transform:scale(1);fill:var(--ink)}
+  16%{opacity:1;transform:scale(1.06);fill:var(--glow)}
+}
+@keyframes spark {
+  0%,12%,100%{opacity:0;transform:scale(1)}
+  1.4%,7%{opacity:1;transform:scale(1.17)}
+}
+/* Some SVG image decoders omit the motion preference of the embedding page. */
+#still:target * { animation:none!important }
+@keyframes fill {
+  0%,98%,100%{opacity:0;transform:scaleY(.3)}
+  1.6%,94%{opacity:1;transform:scaleY(1)}
+}
+</style>
+<rect x="1" y="1" width="628" height="273" rx="22" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
+<rect x="41" y="37" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:46ms"/><rect x="47" y="37" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:69ms"/><rect x="53" y="37" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:92ms"/><rect x="59" y="37" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:115ms"/><rect x="65" y="37" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:138ms"/><rect x="35" y="43" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:46ms"/><rect x="53" y="43" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:115ms"/><rect x="71" y="43" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:184ms"/><rect x="35" y="49" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:69ms"/><rect x="47" y="49" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:115ms"/><rect x="53" y="49" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:138ms"/><rect x="59" y="49" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:161ms"/><rect x="71" y="49" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:207ms"/><rect x="35" y="55" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:92ms"/><rect x="53" y="55" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:161ms"/><rect x="65" y="55" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:207ms"/><rect x="71" y="55" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:230ms"/><rect x="41" y="61" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:138ms"/><rect x="47" y="61" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:161ms"/><rect x="59" y="61" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:207ms"/><rect x="65" y="61" width="5.64" height="5.64" rx="0.9" fill="#E1141A" class="pop" style="--d:230ms"/>
+<rect x="568.57" y="34.29" width="4.97" height="4.97" rx="0.79" fill="#7A5E5A" class="pop" style="--d:69ms"/><rect x="573.86" y="34.29" width="4.97" height="4.97" rx="0.79" fill="#7A5E5A" class="pop" style="--d:92ms"/><rect x="579.14" y="34.29" width="4.97" height="4.97" rx="0.79" fill="#7A5E5A" class="pop" style="--d:115ms"/><rect x="584.43" y="34.29" width="4.97" height="4.97" rx="0.79" fill="#7A5E5A" class="pop" style="--d:138ms"/><rect x="589.71" y="34.29" width="4.97" height="4.97" rx="0.79" fill="#7A5E5A" class="pop" style="--d:161ms"/><rect x="584.43" y="39.57" width="4.97" height="4.97" rx="0.79" fill="#7A5E5A" class="pop" style="--d:161ms"/><rect x="589.71" y="39.57" width="4.97" height="4.97" rx="0.79" fill="#7A5E5A" class="pop" style="--d:184ms"/><rect x="579.14" y="44.86" width="4.97" height="4.97" rx="0.79" fill="#7A5E5A" class="pop" style="--d:161ms"/><rect x="589.71" y="44.86" width="4.97" height="4.97" rx="0.79" fill="#7A5E5A" class="pop" style="--d:207ms"/><rect x="573.86" y="50.14" width="4.97" height="4.97" rx="0.79" fill="#7A5E5A" class="pop" style="--d:161ms"/><rect x="589.71" y="50.14" width="4.97" height="4.97" rx="0.79" fill="#7A5E5A" class="pop" style="--d:230ms"/><rect x="568.57" y="55.43" width="4.97" height="4.97" rx="0.79" fill="#7A5E5A" class="pop" style="--d:161ms"/><rect x="589.71" y="55.43" width="4.97" height="4.97" rx="0.79" fill="#7A5E5A" class="pop" style="--d:253ms"/><rect x="563.29" y="60.71" width="4.97" height="4.97" rx="0.79" fill="#7A5E5A" class="pop" style="--d:161ms"/>
+<text x="96" y="62" text-anchor="start" fill="#1E0B0C" font-size="32" letter-spacing="0" class="rise" style="--d:100ms">ninjaschool-adr</text>
+<text x="36" y="114" text-anchor="start" fill="#7A5E5A" font-size="22" letter-spacing="0" class="rise" style="--d:250ms">Bring a J2ME game to Android with LAN and</text>
+<text x="36" y="145" text-anchor="start" fill="#7A5E5A" font-size="22" letter-spacing="0" class="rise" style="--d:340ms">Bluetooth multiplayer.</text>
+<rect x="38" y="218" width="16" height="16" rx="2.56" fill="#E1141A" class="pop" style="--d:350ms"/>
+<text x="66" y="233" text-anchor="start" fill="#1E0B0C" font-size="20" letter-spacing="0" class="rise" style="--d:420ms">Shell</text>
+<g class="rise" style="--d:640ms">
+<rect x="518.4" y="205" width="75.6" height="40" rx="8" fill="#F1E2DD"/>
+<text x="556.2" y="232" text-anchor="middle" fill="#9A0B10" font-size="19" letter-spacing="0">J2ME</text>
+</g>
+<g class="rise" style="--d:520ms">
+<rect x="396.6" y="205" width="109.8" height="40" rx="8" fill="#F1E2DD"/>
+<text x="451.5" y="232" text-anchor="middle" fill="#9A0B10" font-size="19" letter-spacing="0">Android</text>
+</g>
+</svg>
